@@ -1,16 +1,32 @@
 {
+	"elefant_foot_compensation": "0.1",
 	"from": "User",
 	"inherits": "0.20mm Standard @MyKlipper",
 	"name": "0.20mm Standard AM8",
-	"outer_wall_speed": "150",
+	"outer_wall_speed": [
+		"150",
+		"150",
+		"150"
+	],
 	"print_extruder_id": [
+		"1",
+		"1",
 		"1"
 	],
 	"print_extruder_variant": [
-		"Direct Drive Standard"
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow"
 	],
 	"print_settings_id": "0.20mm Standard AM8",
-	"travel_speed": "150",
+	"seam_position": "random",
+	"sparse_infill_density": "0%",
+	"travel_speed": [
+		"150",
+		"150",
+		"150"
+	],
 	"version": "2.4.0.1",
+	"wall_loops": "2",
 	"wall_sequence": "inner-outer-inner wall"
 }
