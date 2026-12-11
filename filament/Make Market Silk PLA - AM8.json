@@ -1,0 +1,99 @@
+{
+	"compatible_printers": [
+		"MyKlipper 0.4 nozzle"
+	],
+	"default_filament_colour": [
+		"#D4AF37"
+	],
+	"enable_pressure_advance": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"filament_cooling_moves": [
+		"0"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"nil",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"filament_max_volumetric_speed": [
+		"7",
+		"8",
+		"8",
+		"8",
+		"8",
+		"8"
+	],
+	"filament_retraction_length": [
+		"0.6",
+		"0.6",
+		"0.6",
+		"0.6",
+		"0.6",
+		"0.6"
+	],
+	"filament_settings_id": [
+		"Make Market Silk PLA - AM8"
+	],
+	"filament_vendor": [
+		"Make Market"
+	],
+	"filament_wipe": [
+		"1",
+		"1",
+		"1",
+		"1",
+		"1",
+		"1"
+	],
+	"from": "User",
+	"inherits": "Generic PLA @System",
+	"name": "Make Market Silk PLA - AM8",
+	"nozzle_temperature": [
+		"215",
+		"210",
+		"210",
+		"210",
+		"210",
+		"210"
+	],
+	"nozzle_temperature_initial_layer": [
+		"215",
+		"210",
+		"210",
+		"210",
+		"210",
+		"210"
+	],
+	"overhang_fan_speed": [
+		"60"
+	],
+	"pressure_advance": [
+		"0.04",
+		"0.048",
+		"0.048",
+		"0.048",
+		"0.048",
+		"0.048"
+	],
+	"slow_down_layer_time": [
+		"8"
+	],
+	"version": "2.4.0.3"
+}
