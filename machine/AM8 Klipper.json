@@ -36,7 +36,7 @@
 		"200",
 		"200"
 	],
-	"machine_start_gcode": "START_PRINT T_BED=[bed_temperature_initial_layer_single] T_EXTRUDER=[nozzle_temperature_initial_layer] FILAMENT_TYPE=[filament_type]",
+	"machine_start_gcode": "START_PRINT T_BED=[bed_temperature_initial_layer_single] T_EXTRUDER=[nozzle_temperature_initial_layer] FILAMENT_TYPE=[filament_type] PLATE={if curr_bed_type==\"Textured PEI Plate\"}TEXTURED{else}SMOOTH{endif}",
 	"name": "AM8 Klipper",
 	"nozzle_type": [
 		"brass"

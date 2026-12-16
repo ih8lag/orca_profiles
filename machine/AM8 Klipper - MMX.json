@@ -43,7 +43,7 @@
 		"200",
 		"200"
 	],
-	"machine_start_gcode": "; Happy Hare: tools, colours, materials and purge volumes from this file\nMMU_START_SETUP INITIAL_TOOL={initial_tool} TOTAL_TOOLCHANGES=!total_toolchanges! REFERENCED_TOOLS=!referenced_tools! TOOL_COLORS=!colors! TOOL_TEMPS=!temperatures! TOOL_MATERIALS=!materials! FILAMENT_NAMES=!filament_names! PURGE_VOLUMES=!purge_volumes!\nMMU_START_CHECK\nSTART_PRINT T_BED=[bed_temperature_initial_layer_single] T_EXTRUDER={nozzle_temperature_initial_layer[initial_tool]} FILAMENT_TYPE={filament_type[initial_tool]} MMU=1\nMMU_START_LOAD_INITIAL_TOOL\nSTART_PRINT_PRIME",
+	"machine_start_gcode": "; Happy Hare: tools, colours, materials and purge volumes from this file\nMMU_START_SETUP INITIAL_TOOL={initial_tool} TOTAL_TOOLCHANGES=!total_toolchanges! REFERENCED_TOOLS=!referenced_tools! TOOL_COLORS=!colors! TOOL_TEMPS=!temperatures! TOOL_MATERIALS=!materials! FILAMENT_NAMES=!filament_names! PURGE_VOLUMES=!purge_volumes!\nMMU_START_CHECK\nSTART_PRINT T_BED=[bed_temperature_initial_layer_single] T_EXTRUDER={nozzle_temperature_initial_layer[initial_tool]} FILAMENT_TYPE={filament_type[initial_tool]} MMU=1 PLATE={if curr_bed_type==\"Textured PEI Plate\"}TEXTURED{else}SMOOTH{endif}\nMMU_START_LOAD_INITIAL_TOOL\nSTART_PRINT_PRIME",
 	"machine_unload_filament_time": "35",
 	"manual_filament_change": "0",
 	"name": "AM8 Klipper - MMX",
